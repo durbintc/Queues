@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peasant Work Queue</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js"></script>
+</head>
+<body>
+    <div class="container">
+
+        <!--Text Box-->
+        <div class="form-group">
+            <label for="workCount">Number of Work Items:</label>
+            <input type="number" id="workCount" value="5" />
+        </div>
+
+        <!--Button-->
+        <button id="submitBtn" onclick="submitWork()">Queue Work</button>
+
+        <!--Message-->
+        <div id="message" class="message"></div>
+    </div>
+
+
+    <script type="module">
+        import { registerStretchLevels } from "https://spazard1.github.io/webprogramming2025/src/stretchLevels.module.js";
+
+        window.addEventListener("load", () => {
+            registerStretchLevels([
+                "Kuzco Level",
+                "Bucky the Squirrel Level",
+                "Pacha Level"
+            ]);
+        });
+    </script>
+</body>
+</html>

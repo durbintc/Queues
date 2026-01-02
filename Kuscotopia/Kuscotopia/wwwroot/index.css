@@ -1,0 +1,175 @@
+﻿/* Kuscotopia Theme — Regal, Fun, and Efficient */
+/* CSS Code from ChatGPT*/
+
+
+/* Import two fonts:
+   - 'MedievalSharp' for titles (gives a fantasy/royal feel)
+   - 'Poppins' for clean, modern text */
+@import url('https://fonts.googleapis.com/css2?family=MedievalSharp&family=Poppins:wght@400;600&display=swap');
+
+
+/* === Global Styles === */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif; /* Main readable font */
+    background: radial-gradient(circle at center, #fef6e4, #f9e4b7); /* Soft golden background */
+    color: #4b2e05; /* Dark brown text for warmth and contrast */
+    display: flex; /* Center content horizontally and vertically */
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full viewport height */
+}
+
+
+/* === Main Container === */
+.container {
+    background: #fffbe6; /* Light parchment background */
+    border: 4px solid #b37a2a; /* Gold-like border */
+    border-radius: 16px; /* Smooth corners */
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.2); /* Soft drop shadow for depth */
+    padding: 2rem 3rem; /* Interior spacing */
+    width: 320px; /* Fixed width for consistent layout */
+    text-align: center;
+    position: relative;
+    animation: fadeIn 0.8s ease-in-out; /* Subtle entrance animation */
+}
+
+    /* Decorative golden border effect using a pseudo-element */
+    .container::before {
+        content: "";
+        position: absolute;
+        top: -8px;
+        left: -8px;
+        right: -8px;
+        bottom: -8px;
+        border-radius: 20px;
+        background: linear-gradient(45deg, #b37a2a, #e6c67b); /* Gold gradient frame */
+        z-index: -1; /* Places it behind the main container */
+    }
+
+
+/* === Headings === */
+h1 {
+    font-family: 'MedievalSharp', cursive; /* Regal, fantasy-style font */
+    color: #7a3403; /* Deep reddish-brown for contrast */
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+
+/* === Form Layout === */
+.form-group {
+    margin-bottom: 1.5rem; /* Space between inputs */
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+
+/* === Input Fields === */
+input[type="number"] {
+    width: 80%;
+    padding: 0.5rem;
+    border: 2px solid #b37a2a; /* Gold border */
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fffaf0; /* Off-white interior */
+    color: #4b2e05; /* Brown text */
+    text-align: center;
+    transition: 0.2s ease; /* Smooth hover/focus effects */
+}
+
+    /* Highlight input when focused */
+    input[type="number"]:focus {
+        border-color: #e6b800; /* Brighter gold border */
+        outline: none;
+        box-shadow: 0 0 5px #e6b800; /* Glow effect */
+    }
+
+
+/* === Button Styling === */
+button {
+    background: linear-gradient(45deg, #d49a3a, #b37a2a); /* Warm gold gradient */
+    color: #fffbe6; /* Cream text */
+    border: none;
+    border-radius: 12px;
+    padding: 0.7rem 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+    box-shadow: 0 5px 0 #7a3403; /* Creates a “pressed” button illusion */
+}
+
+    /* Button hover effect: lift and brighten */
+    button:hover {
+        background: linear-gradient(45deg, #e6b35c, #c48d3c);
+        transform: translateY(-2px);
+    }
+
+    /* Button active effect: pressed down */
+    button:active {
+        transform: translateY(2px);
+        box-shadow: 0 2px 0 #7a3403;
+    }
+
+
+/* === Message Boxes === */
+.message {
+    margin-top: 1.2rem;
+    padding: 0.8rem;
+    border-radius: 8px;
+    font-weight: 600;
+    display: none; /* Hidden by default */
+}
+
+    /* Show message (controlled by JS) */
+    .message.show {
+        display: block;
+        opacity: 1;
+    }
+
+    /* Success message styling */
+    .message.success {
+        background-color: #c4f0c2;
+        color: #256b1a;
+        border: 2px solid #5fc54e;
+    }
+
+    /* Error message styling */
+    .message.error {
+        background-color: #fdd8d8;
+        color: #7a0707;
+        border: 2px solid #d43c3c;
+    }
+
+
+/* === Animations === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* (Duplicate fadeIn definition — can safely remove one copy) */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
